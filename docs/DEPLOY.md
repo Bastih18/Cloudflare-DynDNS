@@ -47,4 +47,4 @@ After deploying, go to your Worker in the [Cloudflare Dashboard](https://dash.cl
 
 ## Step 4 — Configure your router
 
-Head back to the [README]((../README.md)#router-configuration) for router-specific instructions.
+Head back to the [README](../README.md#router-configuration) for router-specific instructions.
