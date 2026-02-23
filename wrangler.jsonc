@@ -9,7 +9,5 @@
 	"compatibility_flags": [
 		"nodejs_compat"
 	],
-	"vars": {
-		"CLOUDFLARE_ZONE_ID": ""
-	}
+	"vars": {}
 }
