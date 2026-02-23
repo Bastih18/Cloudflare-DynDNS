@@ -28,15 +28,15 @@ After deploying, configure your router using the credentials you set during depl
 
 ### Speedport (Smart 4 / W925V and similar)
 
-Go to **Einstellungen → Internet → Dynamisches DNS**, enable it, select **Anderer Anbieter** and fill in:
+Go to **Settings → Internet → Dynamic DNS**, enable it, select **Other provider (Anderer Anbieter)** and fill in:
 
 | Field | Value |
 |---|---|
 | Hostname | Your domain/subdomain, e.g. `home.example.com` |
 | Username | Your `DYNDNS_USERNAME` |
 | Password | Your `DYNDNS_PASSWORD` |
-| Updateserver-Adresse | `your-worker.your-subdomain.workers.dev` |
-| Protokoll | HTTPS |
+| Update server address (Updateserver-Adresse) | `your-worker.your-subdomain.workers.dev` |
+| Protocol (Protokoll) | HTTPS |
 | Port | 443 |
 
 > The Speedport builds the update request automatically — just enter the server address, not a full URL.
